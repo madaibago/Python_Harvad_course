@@ -1,3 +1,5 @@
+'''This code plots a 2D map of the phase potential vs Omega and delta'''
+
 import matplotlib.pyplot as plt
 import numpy as np
 from math import *
